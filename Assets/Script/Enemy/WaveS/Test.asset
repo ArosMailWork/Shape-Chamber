@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4738d76ee9f8a154989f1815c1857cec, type: 3}
+  m_Name: Test
+  m_EditorClassIdentifier: 
+  ID: 3
+  SpawnRate: 0.3
+  Default:
+    AmountMin: 3
+    AmountMax: 9
+  Bounce:
+    AmountMin: 4
+    AmountMax: 8
+  Split:
+    AmountMin: 3
+    AmountMax: 9
+  SplitBounce:
+    AmountMin: 2
+    AmountMax: 11
+  Explode:
+    AmountMin: 3
+    AmountMax: 6
